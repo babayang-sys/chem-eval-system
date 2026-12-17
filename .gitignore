@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+installer/.venv/
+installer/build/
+installer/dist/
+
+# PyInstaller / runtime temp
+_MEI*/
+*.spec
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
